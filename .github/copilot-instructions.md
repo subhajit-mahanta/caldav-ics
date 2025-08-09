@@ -1,0 +1,4 @@
+- [x] Clarify Project Requirements
+  - Node.js CalDAV-to-ICS bridge with simple UI, Vercel-ready, env vars for credentials, ICS at /calendar.ics, UI at /, README included.
+- [x] Scaffold the Project
+  - Project structure will be created manually for Node.js/Express minimal app with front-end and ICS endpoint.
