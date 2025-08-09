@@ -1,16 +1,17 @@
 {
-  "name": "caldav-ics-bridge",
+  "name": "caldav-ics-nextjs",
   "version": "1.0.0",
-  "description": "CalDAV-to-ICS bridge with simple UI, ready for Vercel deployment.",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "start": "node index.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
-    "express": "^4.18.2",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
     "node-fetch": "^2.6.7",
-    "ical-generator": "^3.6.0",
-    "dotenv": "^16.4.5",
     "xml2js": "^0.4.23"
   }
 }
